@@ -1,7 +1,7 @@
 from collections import Counter
 import math
 
-with open('aoc_d1.txt', 'r') as file:
+with open('inputs/aoc_d1.txt', 'r') as file:
     int_list = [int(x) for x in file.read().splitlines()]
 
 counted_list = Counter(int_list)
